@@ -21,9 +21,11 @@ if [ "$KIND" = web ]; then
     printf 'GEMINI_API_KEY=%s\nAPI_KEY=%s\nVITE_GEMINI_API_KEY=%s\n' \
       "$GEMINI_API_KEY" "$GEMINI_API_KEY" "$GEMINI_API_KEY" > .env.local
   fi
-  if [ -f package-lock.json ]; then npm ci --no-audit --no-fund --legacy-peer-deps || npm install --no-audit --no-fund --legacy-peer-deps
-else npm install --no-audit --no-fund --legacy-peer-deps; fi
-npm run build
+ if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund --legacy-peer-deps || npm install --no-audit --no-fund --legacy-peer-deps
+else
+  npm install --no-audit --no-fund --legacy-peer-deps
+fi
   else
     fail "package.json has no build script. AI Studio apps normally have one (vite build)."
   fi
