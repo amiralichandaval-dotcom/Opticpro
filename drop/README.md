@@ -4,4 +4,4 @@
 2. On this page, tap **Add file → Upload files**, pick the ZIP, and tap **Commit changes**.
 3. Open the **Actions** tab. In about 5 minutes your APK is on the **Releases** page.
 
-You can leave old ZIPs here. The build always uses the one you uploaded last.
+You can leave old ZIPs here. The build always uses the one you uploaded last..
