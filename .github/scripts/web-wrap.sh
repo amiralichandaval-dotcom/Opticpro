@@ -26,6 +26,9 @@ if [ "$KIND" = web ]; then
 else
   npm install --no-audit --no-fund --legacy-peer-deps
 fi
+npm run build
+  npm install --no-audit --no-fund --legacy-peer-deps
+fi
   else
     fail "package.json has no build script. AI Studio apps normally have one (vite build)."
   fi
